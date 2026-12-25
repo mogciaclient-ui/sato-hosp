@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
 import {useState} from 'react';
+import {visitingHours} from '@/lib/data';
 import {usePathname} from 'next/navigation';
 export const navigation=[['当院について','/about'],['外来','/outpatient'],['入院','/hospitalization'],['人間ドック','/checkup'],['通所リハビリ','/day-care'],['採用情報','/recruit']];
 export const footerLinks=[['当院について','/about'],['外来のご案内','/outpatient'],['入院のご案内','/hospitalization'],['医療設備','/facility'],['通所リハビリ','/day-care'],['よくある質問','/faq'],['採用情報','/recruit'],['サイトマップ','/sitemap'],['プライバシーポリシー','/privacy']];
@@ -16,4 +17,4 @@ export function PageHero({title,en,description}:{title:string,en:string,descript
 export function DataTable({rows,head,className=''}:{rows:React.ReactNode[][],head?:string[],className?:string}){return <div className={`table-scroll ${className}`}><table className={head?'data-table has-head':'data-table'}>{head&&<thead><tr>{head.map((h,i)=><th key={i}>{h}</th>)}</tr></thead>}<tbody>{rows.map((row,i)=><tr key={i}>{row.map((cell,j)=>j===0?<th scope="row" key={j}>{cell}</th>:<td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>}
 export function Steps({items}:{items:[string,string][]}) {return <div className="steps">{items.map(([title,description],i)=><div key={title}><span className="number">{i+1}</span><h3>{title}</h3><p>{description}</p></div>)}</div>}
 export function PhonePanel({title='ご予約・お問い合わせ',children}:{title?:string,children?:React.ReactNode}) {return <div className="phone-panel"><strong>{title}</strong><a href="tel:0957342062">0957-34-2062</a>{children}</div>}
-export function Hours({home=false}:{home?:boolean}){return <><DataTable className="hours-table" head={['受付時間','月','火','水','木','金','土','日・祝']} rows={[['9:00〜12:30','●','●','●','●','●','●',home?'—':'休'],['14:00〜18:00','●','●','●','●','●','▲',home?'—':'休']]}/><p className="note">▲ 土曜午後は17:00まで ／ 休診日：日曜日・祝祭日<br/>{home&&<>面会時間：平日・土 13:00〜19:00 ／ 日・祝 10:00〜17:00</>}{!home&&<><br/>※眼科は9:00〜16:00、整形外科（金曜）は14:00〜16:30です</>}</p></>}
+export function Hours({home=false}:{home?:boolean}){return <><DataTable className="hours-table" head={['受付時間','月','火','水','木','金','土','日・祝']} rows={[['9:00〜12:30','●','●','●','●','●','●',home?'—':'休'],['14:00〜18:00','●','●','●','●','●','▲',home?'—':'休']]}/><p className="note">▲ 土曜午後は17:00まで ／ 休診日：日曜日・祝祭日<br/>{home&&<>面会時間：{visitingHours.summary}</>}{!home&&<><br/>※眼科は9:00〜16:00、整形外科（金曜）は14:00〜16:30です</>}</p></>}

@@ -6,7 +6,6 @@ export const pages:Record<string,{title:string,en:string,description:string}>={
 about:{title:'当院について',en:'ABOUT',description:'昭和33年の佐藤医院開院から60年以上 小長井の地で、地域に密着した医療を続けています'},
 outpatient:{title:'外来のご案内',en:'OUTPATIENT',description:'10の診療科で、地域の皆様の「ちょっと気になる」から専門的な治療まで対応します'},
 hospitalization:{title:'入院のご案内',en:'HOSPITALIZATION',description:'早期の退院に向けて、患者様が安心して過ごせる入院環境を整えています'},
-checkup:{title:'人間ドック',en:'MEDICAL CHECKUP',description:'人間ドックの実施状況についてご案内します'},
 facility:{title:'医療設備',en:'FACILITY',description:'各種検査機器とリハビリテーション室で、診断から回復までを支えます'},
 'day-care':{title:'通所リハビリテーション',en:'DAY CARE',description:'住みなれた地域での暮らしを、日帰りのリハビリと介護で支えます'},
 recruit:{title:'採用情報',en:'RECRUIT',description:'小長井の地域医療を、一緒に支えてくれる仲間を募集しています'},
@@ -29,8 +28,7 @@ export const faqItems=[
 ['入院セットはどのように申し込みますか？','入院案内時にお渡しする「入院セット 利用申込確認書」にご記入のうえ、病院受付へご提出ください。お申し込み当日からご利用いただけます。'],
 ['入院セットの支払いは入院費に含まれますか？','入院費とは別のお支払いです。病院指定業者との直接契約となり、毎月末締め・翌月中旬に請求書と払込票が郵送されます。契約期間中は使用の有無にかかわらず日額料金が発生します。'],
 ['通所リハビリの見学はできますか？','見学はいつでも可能です。あらかじめお電話（0957-34-2062）でご連絡ください。'],
-['通所リハビリの利用対象を教えてください','要支援1〜要介護5の方が対象です。在宅酸素や胃ろう栄養の方も受け入れています。'],
-['人間ドックは受けられますか？','現在、人間ドックは実施しておりません。']
+['通所リハビリの利用対象を教えてください','要支援1〜要介護5の方が対象です。在宅酸素や胃ろう栄養の方も受け入れています。']
 ];
 export const floorPoints=[
 {number:1,label:'受付・待合室',x:80,y:290},{number:2,label:'食堂',x:430,y:80},{number:3,label:'診察室',x:340,y:360},{number:4,label:'処置室',x:410,y:350},{number:5,label:'レントゲン室',x:510,y:250},{number:6,label:'CT室',x:600,y:250},{number:7,label:'リハビリ室',x:580,y:330},{number:8,label:'眼科',x:460,y:300},{number:9,label:'病室',x:135,y:816},{number:10,label:'ナースステーション',x:370,y:796},{number:11,label:'2階ロビー',x:450,y:706},{number:12,label:'手術室',x:600,y:876}
